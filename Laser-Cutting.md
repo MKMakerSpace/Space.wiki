@@ -8,8 +8,10 @@ We ask a small usage fee to cover the cost of upkeep and repair of the laser, no
 
 We have plans to purchase another larger, more powerful machine soon and are on the lookout for something suitable.
 
-| Current Status | **Functional **|
+## Machines
+| Info | HPC3040 |
 | ------------- | ------------- |
+| Current Status | **Functional**|
 | Training Required | **Yes** |
 | Location  | **Laser Room**  |
 | Owner  | **MK Makerspace**  |
