@@ -8,6 +8,7 @@ We have mainly FDM 3D Printers, using filament to extrude plastic into shapes, a
 | ------------- | ------------- | ------------- | ------------- |
 | Current Status | **Functional**| **Functional**| **Not In Use** |
 | Training Required | **Yes** | **Yes** | **Yes** |
+| Type | **FDM** | **FDM** | **SLA** |
 | Location  | **3D Printer Room**  | **3D Printer Room**  | **3D Printer Room**  |
 | Owner  | **James Morrison**  | **MK Makerspace**| **MK Makerspace** |
 | Requested Donation| **£ /g** | **£ /g** | **£ /g** |
