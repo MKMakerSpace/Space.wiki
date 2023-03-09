@@ -4,3 +4,20 @@ Much like the laser cutter, the 3D Printers are one of the most commonly used to
 
 We have mainly FDM 3D Printers, using filament to extrude plastic into shapes, as well as one SLA machine which uses resin, which is selectively cured to form shapes. The FDM machines are more suited for larger, less artistic items whereas the SLA machine excels at high detail small parts such as figurines.
 
+|Info | Ender 3 | Ender ELF (BIG) | Sally |
+| ------------- | ------------- | ------------- | ------------- |
+| Current Status | **Functional**| **Functional**| **Not In Use** |
+| Training Required | **Yes** | **Yes** | **Yes** |
+| Location  | **3D Printer Room**  | **3D Printer Room**  | **3D Printer Room**  |
+| Owner  | **James Morrison**  | **MK Makerspace**| **MK Makerspace** |
+| Requested Donation| **£ /g** | **£ /g** | **£ /g** |
+| Responsible Persons | **James Morrison** | | |
+| Software | **Octoprint/PrusaSlic3r** |**Octoprint/PrusaSlic3r** | **Octoprint/PrusaSlic3r** |
+
+## Laser Troubleshooting
+If you encounter problems with the laser, please let the responsible persons know immediately. 
+
+Add here a guide to basic laser troubleshooting
+
+## Laser Guide
+The Guide to using the laser cutter can be found : Put here when ready.
