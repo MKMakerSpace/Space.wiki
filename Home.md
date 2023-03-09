@@ -3,3 +3,8 @@
 # Welcome to the Milton Keynes Makerspace wiki!
 
 We are Milton Keynes Maker Space (a subgroup of [Men in Sheds MK](https://meninshedsmk.org.uk/)). We meet every Monday and Wednesday evening from 6pm until late at [Men in Sheds MK](https://meninshedsmk.org.uk/) at Kiln Farm, Milton Keynes. We like to make things, chat about stuff and other bits and bobs. We are a friendly and inclusive bunch who are looking to meet new people and gain more members. [Come visit us!](https://mkmakerspace.co.uk/about-us/)
+
+
+## List of Local Supplies
+
+We try to keep an updated list of local suppliers, for when you need that one thing right now... [Click Here](https://drive.google.com/open?id=1CBimXnw2ej16PKZGRcLXZCAoMahJtV4T&usp=sharing)
