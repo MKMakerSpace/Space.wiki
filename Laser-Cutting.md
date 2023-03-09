@@ -19,9 +19,12 @@ We have plans to purchase another larger, more powerful machine soon and are on 
 
 ## Laser Troubleshooting
 If you encounter problems with the laser, please let the responsible persons know immediately. 
+
 Add here a guide to basic laser troubleshooting
 
 ## Laser Guide
-The Guide to using the laser cutter can be found : Put here when ready
+The Guide to using the laser cutter can be found : Put here when ready.
+
 This is meant as a reminder document, you must complete the machine training before being able to use the machine.
+
 
