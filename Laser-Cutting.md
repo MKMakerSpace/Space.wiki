@@ -1,5 +1,5 @@
 # Laser Cutter
-![Uploading 49461741361_c91fc156b7_o.jpg…]()
+<img src="https://user-images.githubusercontent.com/33754415/224138882-adb8900e-5e88-4d95-9183-873932e1e0ca.jpg" width=50% height=50%></img>
 
 One of our most popular tools, the Makerspace currently own a heavily modified HPC Laser 3040, similar to the common k40 machines.
 This machine can cut and engrave many materials up to a total size approximately A4 (American Letter), and is most often used for Acrylic and Plywood. The laser is equipped with a chiller, air assist compressor and new replacement electronics allowing the use of LightBurn software 
