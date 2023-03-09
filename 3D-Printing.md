@@ -14,10 +14,10 @@ We have mainly FDM 3D Printers, using filament to extrude plastic into shapes, a
 | Responsible Persons | **James Morrison** | | |
 | Software | **Octoprint/PrusaSlic3r** |**Octoprint/PrusaSlic3r** | **Octoprint/PrusaSlic3r** |
 
-## Laser Troubleshooting
-If you encounter problems with the laser, please let the responsible persons know immediately. 
+## 3D Printer Troubleshooting
+If you encounter problems with a 3D Printer, please let the responsible persons know immediately. 
 
-Add here a guide to basic laser troubleshooting
+Add here a guide to basic 3D Printer troubleshooting
 
-## Laser Guide
-The Guide to using the laser cutter can be found : Put here when ready.
+## 3D Printing Guide
+The Guide to using the 3D Printers can be found : Put here when ready.
