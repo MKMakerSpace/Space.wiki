@@ -4,6 +4,8 @@ Much like the laser cutter, the 3D Printers are one of the most commonly used to
 
 We have mainly FDM 3D Printers, using filament to extrude plastic into shapes, as well as one SLA machine which uses resin, which is selectively cured to form shapes. The FDM machines are more suited for larger, less artistic items whereas the SLA machine excels at high detail small parts such as figurines.
 
+## Current Machines
+
 |Info | Ender 3 | Ender ELF (BIG) | Sally |
 | ------------- | ------------- | ------------- | ------------- |
 | Current Status | **Functional**| **Functional**| **Not In Use** |
