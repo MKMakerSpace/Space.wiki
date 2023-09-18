@@ -10,7 +10,7 @@ We have plans to purchase another larger, more powerful machine soon and are on 
 
 ## Machines
 | Info | HPC3040 |CTR Laser TMX12|
-| ------------- | ------------- |
+| ------------- | ------------- | ------------- |
 | Current Status | **Functional**| **Functional**|
 | Training Required | **Yes** | **Yes** |
 | Location  | **Laser Room**  | **Laser Room**  |
