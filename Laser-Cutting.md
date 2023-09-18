@@ -1,5 +1,5 @@
 # Laser Cutters
-<img src="https://user-images.githubusercontent.com/33754415/224138882-adb8900e-5e88-4d95-9183-873932e1e0ca.jpg" width=50% height=50%></img>
+<img src="https://github.com/MKMakerSpace/Space/assets/33754415/665981bd-2831-4c81-a2ac-afba8faf81e1" width=50% height=50%></img>
 
 Some of our most popular tools, the Makerspace currently own a heavily modified HPC Laser 3040, similar to the common k40 machines, as well as a larger CTR Laser TMX90 with a modified DSP controller. The larger machine is our newest acquisition after looking for many years for a suitable machine, and time to buy.
 
