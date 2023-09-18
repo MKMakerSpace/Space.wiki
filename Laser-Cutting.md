@@ -14,6 +14,7 @@ We ask a small usage fee to cover the cost of upkeep and repair of the laser, no
 
 ***
 
+<img src="https://github.com/MKMakerSpace/Space/assets/33754415/fa761770-5660-464a-be05-6ffc9ac2ee94" width=50% height=50%></img>
 
 ## Machines
 | Info | HPC3040 |CTR Laser TMX90|
@@ -27,6 +28,28 @@ We ask a small usage fee to cover the cost of upkeep and repair of the laser, no
 | Software | **LightBurn** |**LightBurn** |
 
 ***
+
+## Materials
+
+We try to keep a stock of materials commonly used where possible, however we cannot guarantee we will have what you need. Material is sold by area at prices stated: xyz
+
+## Banned Materials
+
+Some materials are banned for safety or cleanliness reasons, this list is not exhaustive, if you are unsure please ask.
+
+* PVC/Vinyl - Chlorine can damage the laser and produce deadly chlorine gas. Any other material containing Chlorine is also banned.
+* Polystyrene (foam - clear sheet is ok but doesn't cut too nicely)
+* Polycarbonate
+* Carbon Fibre & Metals
+* Food
+* Treated Leather or formaldehyde containing materials- releases Formaldehyde which is also toxic
+* Epoxy/Fibreglass
+
+If you are unsure, please ask.
+
+***
+
+
 
 ## Laser Troubleshooting
 If you encounter problems with the laser, please let the responsible persons know immediately. 
