@@ -1,15 +1,17 @@
-# Laser Cutter
+# Laser Cutters
 <img src="https://user-images.githubusercontent.com/33754415/224138882-adb8900e-5e88-4d95-9183-873932e1e0ca.jpg" width=50% height=50%></img>
 
-One of our most popular tools, the Makerspace currently own a heavily modified HPC Laser 3040, similar to the common k40 machines.
-This machine can cut and engrave many materials up to a total size approximately A4 (American Letter), and is most often used for Acrylic and Plywood. The laser is equipped with a chiller, air assist compressor and new replacement electronics allowing the use of LightBurn software 
+Some of our most popular tools, the Makerspace currently own a heavily modified HPC Laser 3040, similar to the common k40 machines, as well as a larger CTR Laser TMX90 with a modified DSP controller. The larger machine is our newest acquisition after looking for many years for a suitable machine, and time to buy.
+
+The smaller red machine can cut and engrave many materials up to a total size approximately A4 (American Letter), and is most often used for Acrylic and Plywood. The laser is equipped with a chiller, air assist compressor and new replacement electronics allowing the use of LightBurn software. 
+
+The larger blue machine can cut and engrave many materials up to a total size 1000 x 600 mm, and is most often used for Acrylic and Plywood. The laser is equipped with a chiller, air assist compressor and new replacement electronics allowing the use of LightBurn software. 
 
 We ask a small usage fee to cover the cost of upkeep and repair of the laser, notably the laser tube requires replacement as a consumable item.
 
-We have plans to purchase another larger, more powerful machine soon and are on the lookout for something suitable.
 
 ## Machines
-| Info | HPC3040 |CTR Laser TMX12|
+| Info | HPC3040 |CTR Laser TMX90|
 | ------------- | ------------- | ------------- |
 | Current Status | **Functional**| **Functional**|
 | Training Required | **Yes** | **Yes** |
