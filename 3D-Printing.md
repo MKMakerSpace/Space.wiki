@@ -102,3 +102,14 @@ Additionally, you'll often need selections from (a subset of) these software cat
 - CAD
 - ???
 - Made a loss on this one
+
+
+### Marlin configuration guide
+
+TODO
+
+
+
+### Klipper configuration guide
+
+TODO (by someone other than me)
