@@ -76,7 +76,7 @@ SLA resin is often toxic and the curing process produces fumes. At this stage, t
 **NOTICE**  
 We kindly ask that you do not attempt to fix problems with our main infrastructure 3D printers. If you wish to experiment with printer hardware or firmware we have other machines for this purpose, but we strive to document all changes to infrastructure printers as well as their current status.
 
-If you encounter any problems with a 3D Printer, even those that don't interfere with your print, please let the responsible persons know immediately. This can be done on our (Slack workspace in the `#3dprinters` channel)[<!-- TODO link -->].
+If you encounter any problems with a 3D Printer, even those that don't interfere with your print, please let the responsible persons know immediately. This can be done on our [Slack workspace in the `#3dprinters` channel](TODO link).
 
 In the event that you don't have access to Slack, it is acceptable to leave a prominent physical note on the machine. In this case, please state the nature of the problem and what time it occurred.
 
@@ -85,7 +85,7 @@ You can perform this communication anonymously. It is not for the purpose of bla
 
 
 ## 3D Printing Guide
-Many of our members own 3D printers and have hundreds of hours cumulative use. During our open times <!-- TODO link to open times -->there will almost always be someone willing to offer a quick run through the basic premise of 3D printing and offer advice as you experiment. Alternatively, you can ask on our [Slack workspace in the `#3dprinters` channel](<!-- TODO link -->).
+Many of our members own 3D printers and have hundreds of hours cumulative use. During our open times <!-- TODO link to open times -->there will almost always be someone willing to offer a quick run through the basic premise of 3D printing and offer advice as you experiment. Alternatively, you can ask on our [Slack workspace in the `#3dprinters` channel](TODO link).
 
 <!-- TODO do we insist on members receiving familiarisation/accreditation? -->
 
