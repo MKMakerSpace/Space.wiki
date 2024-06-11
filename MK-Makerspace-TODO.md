@@ -1,6 +1,9 @@
 # A Todo list for the space itself <!-- and all therein lies -->
 
 - Update the Wiki
+    - 3D printer section isn't finished. See the markdown for details
+    - Games night page
+
 - Add all the things to this list
     - Clone the Trello board
 - Blinkenlights
