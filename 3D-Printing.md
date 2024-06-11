@@ -53,7 +53,7 @@ SLA resin is often toxic and the curing process produces fumes. At this stage, t
                 - PETG
                 - Chocolate
         - location
-        - 
+        - TODO
 
 
 ### Prusa Mk 3
@@ -85,7 +85,7 @@ You can perform this communication anonymously. It is not for the purpose of bla
 
 
 ## 3D Printing Guide
-Many of our members own 3D printers and have hundreds of hours cumulative use. During our open times <!-- TODO link to open times -->there will almost always be someone willing to offer a quick run through the basic premise of 3D printing and offer advice as you experiment. Alternatively, you can ask on our (Slack workspace in the `#3dprinters` channel)[<!-- TODO link -->].
+Many of our members own 3D printers and have hundreds of hours cumulative use. During our open times <!-- TODO link to open times -->there will almost always be someone willing to offer a quick run through the basic premise of 3D printing and offer advice as you experiment. Alternatively, you can ask on our [Slack workspace in the `#3dprinters` channel](<!-- TODO link -->).
 
 <!-- TODO do we insist on members receiving familiarisation/accreditation? -->
 
