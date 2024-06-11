@@ -1,3 +1,7 @@
+<!-- Page TODO
+    - 3D printer info
+    - 3D printing guide/tutorial
+-->
 # 3D Printing
 
 Much like the laser cutter, the 3D Printers are one of the most commonly used tools in the Makerspace. Our machines have grown and changed over time and usually run Octoprint - a Project is underway to streamline Octoprint giving each member a user account.
