@@ -1,4 +1,4 @@
-# Laser Cutters
+# Laser Cuttering
 <img src="https://github.com/MKMakerSpace/Space/assets/33754415/665981bd-2831-4c81-a2ac-afba8faf81e1" width=50% height=50%></img>
 **New Laser Room under construction.**
 
