@@ -1,17 +1,21 @@
 # Electronics documentation
 
-## Soldering guides/instructions
+
+## TODO
+
+## Guides
+### Soldering guides/instructions
 - soldering
 
-## Power supplies guide
-### Safety concerns
+### Power supplies guide
+**Safety concerns**  
 - power supplies
 
-## Function generators guide
-### Safety concerns
+### Function generators guide
+**Safety concerns**  
 - function generators
 
 
-## Oscilloscopes guide
-### Safety concerns
+### Oscilloscopes guide
+**Safety concerns**  
 - oscilloscopes
