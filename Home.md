@@ -6,6 +6,22 @@ The Wiki is currently under construction and therefore a bit sparse.
 We are Milton Keynes Maker Space (a subgroup of [Men in Sheds MK](https://meninshedsmk.org.uk/)). We meet every Monday and Wednesday evening from 6pm until late at [Men in Sheds MK](https://meninshedsmk.org.uk/) at Kiln Farm, Milton Keynes. We like to make things, chat about stuff and other bits and bobs. We are a friendly and inclusive bunch who are looking to meet new people and gain more members. [Come visit us!](https://mkmakerspace.co.uk/about-us/)
 
 
+
+## Contents
+**Facilities**
+[[Laser Cutting]](https://github.com/MKMakerSpace/Space/wiki/Laser-Cutting)
+[[3D Printing]](https://github.com/MKMakerSpace/Space/wiki/MKMS-%E2%80%90-3D-Printing)
+[[Electronics]](https://github.com/MKMakerSpace/Space/wiki/MKMS-%E2%80%90-Electronics)
+[[Metal working]](https://github.com/MKMakerSpace/Space/wiki/Workshop-%E2%80%90-Metal-working)
+[[Wood working]](https://github.com/MKMakerSpace/Space/wiki/Workshop-%E2%80%90-Wood-working)  
+**Social**
+[[Games nights]](https://github.com/MKMakerSpace/Space/wiki/Social-%E2%80%90-Games-nights)
+
+[00 ‐ MK Makerspace TODO](https://github.com/MKMakerSpace/Space/wiki/00-%E2%80%90-MK-Makerspace-TODO)
+[Documentation ‐ Accreditation Process](https://github.com/MKMakerSpace/Space/wiki/Documentation-%E2%80%90-Accreditation-Process)
+[Documentation ‐ Network Infrastructure](https://github.com/MKMakerSpace/Space/wiki/Documentation-%E2%80%90-Network-Infrastructure)
+
+
 ## List of Local Suppliers
 
 We try to keep an updated list of local suppliers, for when you need that one thing right now... [Click Here](https://drive.google.com/open?id=1CBimXnw2ej16PKZGRcLXZCAoMahJtV4T&usp=sharing)
