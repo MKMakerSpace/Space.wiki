@@ -21,7 +21,6 @@ Here’s where most of us hang out and hack on things. We now have much more ava
 ## 3D Printers
 
 <img decoding="async" src="https://live.staticflickr.com/4777/39005128240_113b6abb6c_k.jpg" width="30%" alt="Tall hypercube printing a skull in case mode.">
-TODO IMAGE Tall hypercube printing a skull in case mode.
 
 We have many 3D printers for members to use, and have an active community interested in all aspects of 3D Printing. We currently have three Hypercube Printers and a Wanhao Duplicator 422S available to use, as well as a good selection of different colour and material filaments. One of these printers is an experimental printer for printing large components with a 1mm nozzle.
 
@@ -33,19 +32,19 @@ The Makerspace owns a HPC LS-3020 CO2 Laser Cutter / Engraver for member use as 
 
 ## Electronics
 
-TODO IMAGE New signal generator.
+<img decoding="async" src="https://live.staticflickr.com/844/42694918145_6f33126654_k.jpg" width="80%" alt="New signal generator.">
 
 We have almost all the tools you could ever need to work on basic electronics projects, such as soldering irons, multimeters , oscilloscopes, power supplies and even a digital microscope! We also keep stocks of many components and general sundries you may need.
 
 ## Woodworking
 
-TODO IMAGE Band Saw
+<img decoding="async" src="https://live.staticflickr.com/5593/29910108553_72d9915ba4_k.jpg" width="30%" alt="Band Saw">
 
 We have access to a well equipped Woodworking workshop, including large and smaller bandsaws, chopsaw, multiple lathes, sanders, drill presses, a morticer and much more.We also have a large stock of timber and sheet materials.
 
 ## Metalworking
 
-TODO IMAGE New mill for the metal working shop.
+<img decoding="async" src="https://live.staticflickr.com/1847/29561647417_226c1ecb68_k.jpg" width="30%" alt="New mill for the metal working shop.">
 
 We also have access to a well equipped Metalworking workshop, including horizontal and vertical bandsaws, chopsaw, Myford Super Seven & Lorch Lathes, Milling Machine, drill presses, welders, grinders, sheet metal bender/brake, arbor press and much more. We also have a small stock of scrap material available for members to use on projects.
 Clamps!
