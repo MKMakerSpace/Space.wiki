@@ -1,3 +1,4 @@
+***
 **Facilities**
 [[Laser Cutting]](https://github.com/MKMakerSpace/Space/wiki/MKMS-%E2%80%90-Laser-Cutting)
 [[3D Printing]](https://github.com/MKMakerSpace/Space/wiki/MKMS-%E2%80%90-3D-Printing)
@@ -9,7 +10,7 @@
 **Social**
 [[Games nights]](https://github.com/MKMakerSpace/Space/wiki/Social-%E2%80%90-Games-nights)
 [[Pub nights]](https://github.com/MKMakerSpace/Space/wiki/Social-%E2%80%90-Pub-nights)
-
+***
 <img src="https://user-images.githubusercontent.com/33754415/224131895-61a32ea7-3def-4444-b21b-584cead9bfce.png" width=20% height=20%></img>
 
 # Welcome to the Milton Keynes Makerspace wiki!
