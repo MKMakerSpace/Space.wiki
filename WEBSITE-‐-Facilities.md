@@ -26,7 +26,7 @@ We have many 3D printers for members to use, and have an active community intere
 
 ## Laser Cutter
 
-TODO IMAGE Laser and CNC cut chairs.
+<img decoding="async" src="[https://live.staticflickr.com/7847/31889456357_04a5a4006f_k.jpg](view-source:https://live.staticflickr.com/7847/31889456357_04a5a4006f_k.jpg)" width="80%" alt="Laser and CNC cut chairs.">
 
 The Makerspace owns a HPC LS-3020 CO2 Laser Cutter / Engraver for member use as well as having a good selection of stock material. The Laser can cut sheets just larger than A4, with the depth of cut being dependant on the material chosen. The Laser cutter requires a short training class before use. We also ask for a small donation when using the laser cutter to fund its ongoing maintenance and eventually the option of purchasing a larger laser cutter! We have recently replaced the laser tube, and controller as part of this ongoing maintenance.
 
