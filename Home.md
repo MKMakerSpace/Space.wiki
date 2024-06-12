@@ -29,3 +29,4 @@ We try to keep an updated list of local suppliers, for when you need that one th
 [Documentation ‐ Network Infrastructure](https://github.com/MKMakerSpace/Space/wiki/Documentation-%E2%80%90-Network-Infrastructure)  
 [Documentation ‐ Electrickery](https://github.com/MKMakerSpace/Space/wiki/Documentation-%E2%80%90-Electrickery)  
 [Documentation ‐ Electronics room](https://github.com/MKMakerSpace/Space/wiki/Documentation-%E2%80%90-Electronics-room)  
+[Documentation ‐ Membership fee](https://github.com/MKMakerSpace/Space/wiki/Documentation-%E2%80%90-Membership-fees)
