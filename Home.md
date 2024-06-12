@@ -4,7 +4,8 @@
 [[Electronics]](https://github.com/MKMakerSpace/Space/wiki/MKMS-%E2%80%90-Electronics)
 [[Metal working]](https://github.com/MKMakerSpace/Space/wiki/Workshop-%E2%80%90-Metal-working)
 [[Wood working]](https://github.com/MKMakerSpace/Space/wiki/Workshop-%E2%80%90-Wood-working)
-[[Mezzanine]](https://github.com/MKMakerSpace/Space/wiki/MKMS-%E2%80%90-Mezzanine)  
+[[Mezzanine]](https://github.com/MKMakerSpace/Space/wiki/MKMS-%E2%80%90-Mezzanine)
+[[Sewing group]](https://github.com/MKMakerSpace/Space/wiki/MKMS-%E2%80%90-Sewing-group)  
 **Social**
 [[Games nights]](https://github.com/MKMakerSpace/Space/wiki/Social-%E2%80%90-Games-nights)
 [[Pub nights]](https://github.com/MKMakerSpace/Space/wiki/Social-%E2%80%90-Pub-nights)
