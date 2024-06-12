@@ -6,7 +6,7 @@
 [[Wood working]](https://github.com/MKMakerSpace/Space/wiki/Workshop-%E2%80%90-Wood-working)  
 **Social**
 [[Games nights]](https://github.com/MKMakerSpace/Space/wiki/Social-%E2%80%90-Games-nights)
-[Social ‐ Pub nights](https://github.com/MKMakerSpace/Space/wiki/Social-%E2%80%90-Pub-nights)
+[[Pub nights]](https://github.com/MKMakerSpace/Space/wiki/Social-%E2%80%90-Pub-nights)
 
 <img src="https://user-images.githubusercontent.com/33754415/224131895-61a32ea7-3def-4444-b21b-584cead9bfce.png" width=20% height=20%></img>
 
