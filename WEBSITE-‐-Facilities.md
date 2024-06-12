@@ -50,15 +50,17 @@ We also have access to a well equipped Metalworking workshop, including horizont
 Clamps!
 
 You can never have too many….  
-Clamps  
-CNC Router  
-MPCNC new home.  
+<img decoding="async" src="https://live.staticflickr.com/5519/29910103203_404b0d171d_k.jpg" width="80%" alt="Clamps">
+
+## CNC Router
+
+<img decoding="async" src="https://live.staticflickr.com/7894/46778908192_785a9edd69_k.jpg" width="80%" alt="MPCNC new home.">
 
 One of our members, Jim, has built a MPCNC (Mostly Printed CNC Machine) which can be used to mill and route out designs on a number of materials. It has since been expanded to increase the machine capacity.
 
 ## Kitchen
 
-TODO IMAGE Kitchen
+<a href="https://www.flickr.com/photos/technomadicjim/29910101313/in/pool-mkmakerspace/"><img decoding="async" src="https://farm9.staticflickr.com/8661/29910101313_6732447daf_z.jpg" alt="Kitchen" width="640" height="480" /></a>
 
 We have access to a small kitchen for member use, stocked with tea, coffee, mugs etc. It also has a dishwasher, microwave and small microwave oven.
 
