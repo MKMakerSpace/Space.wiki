@@ -15,8 +15,8 @@ We have multiple FDM 3D Printers which use filament to extrude specific types of
 
 FDM printers are relatively cheap to purchase, run and maintain. The plastic filament is also cost-effective and safe to handle. The FDM machines are more suited for larger, less artistic but more functional items due to having noticable layer lines, even on the finest and most detailed settings.
 
-**SAFETY NOTICE**  
-Care should be taken around the "hot end"; the heating element and nozzle that melts and extrudes the molten plastic; this component will often exceed 200°C.
+> **SAFETY NOTICE**  
+> Care should be taken around the "hot end"; the heating element and nozzle that melts and extrudes the molten plastic; this component will often exceed 200°C.
 
 ### SLA
 We also have one SLA or "resin" printer loaned to us. This type uses a type of liquid chemical which is selectively "set" via exposure to a specialised LCD screen. The model then needs to be washed in IPA and cured in UV light, though some formulations allow other curing processes.
@@ -25,8 +25,8 @@ SLA printer resin is more expensive per unit of mass and the printers themselves
 
 SLA machines excel at high detail small parts such as art models or tabletop figurines.
 
-**SAFETY NOTICE**  
-SLA resin is often toxic and the curing process produces fumes. At this stage, the SLA printer is not in use.
+> **SAFETY NOTICE**  
+> SLA resin is often toxic and the curing process produces fumes. At this stage, the SLA printer is not in use.
 
 
 
