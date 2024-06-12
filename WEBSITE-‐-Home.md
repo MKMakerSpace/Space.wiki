@@ -14,4 +14,10 @@ We are always open Monday and Wednesday evening after 6pm though. Check our Slac
 
 
 ## Latest Photos from our [Flickr Group](https://www.flickr.com/groups/mkmakerspace/)
+TODO
+
+
+
+## Our Latest Blog Posts:
+TODO
 
