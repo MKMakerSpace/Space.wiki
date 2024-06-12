@@ -73,8 +73,8 @@ SLA machines excel at high detail small parts such as art models or tabletop fig
 
 
 ## 3D Printer Troubleshooting
-**NOTICE**  
-We kindly ask that you do not attempt to fix problems with our main infrastructure 3D printers. If you wish to experiment with printer hardware or firmware we have other machines for this purpose, but we strive to document all changes to infrastructure printers as well as their current status.
+> **NOTICE**  
+> We kindly ask that you do not attempt to fix problems with our main infrastructure 3D printers. If you wish to experiment with printer hardware or firmware we have other machines for this purpose, but we strive to document all changes to infrastructure printers as well as their current status.
 
 If you encounter any problems with a 3D Printer, even those that don't interfere with your print, please let the responsible persons know immediately. This can be done on our [Slack workspace in the `#3dprinters` channel](<!-- TODO link -->).
 
