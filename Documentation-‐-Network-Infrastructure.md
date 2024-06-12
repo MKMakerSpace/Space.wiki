@@ -1,3 +1,5 @@
 # Network Infrastructure
 
-We have a network. TODO
+- One BT router, on defaults
+- Two Asus access points for WIFI
+    - One upstairs, one downstairs
