@@ -20,6 +20,7 @@ Here’s where most of us hang out and hack on things. We now have much more ava
 
 ## 3D Printers
 
+<img decoding="async" src="https://live.staticflickr.com/4777/39005128240_113b6abb6c_k.jpg" width="30%" alt="Tall hypercube printing a skull in case mode.">
 TODO IMAGE Tall hypercube printing a skull in case mode.
 
 We have many 3D printers for members to use, and have an active community interested in all aspects of 3D Printing. We currently have three Hypercube Printers and a Wanhao Duplicator 422S available to use, as well as a good selection of different colour and material filaments. One of these printers is an experimental printer for printing large components with a 1mm nozzle.
