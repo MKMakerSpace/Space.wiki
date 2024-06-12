@@ -24,9 +24,9 @@ We try to keep an updated list of local suppliers, for when you need that one th
 
 
 ## Documentation
-[00 ‐ MK Makerspace TODO](https://github.com/MKMakerSpace/Space/wiki/00-%E2%80%90-MK-Makerspace-TODO)  
-[Documentation ‐ Accreditation Process](https://github.com/MKMakerSpace/Space/wiki/Documentation-%E2%80%90-Accreditation-Process)  
-[Documentation ‐ Network Infrastructure](https://github.com/MKMakerSpace/Space/wiki/Documentation-%E2%80%90-Network-Infrastructure)  
+[MK Makerspace TODO](https://github.com/MKMakerSpace/Space/wiki/00-%E2%80%90-MK-Makerspace-TODO)  
+[Documentation ‐ Accreditation Process](https://github.com/MKMakerSpace/Space/wiki/Documentation-%E2%80%90-Accreditation-Process)    
 [Documentation ‐ Electrickery](https://github.com/MKMakerSpace/Space/wiki/Documentation-%E2%80%90-Electrickery)  
 [Documentation ‐ Electronics room](https://github.com/MKMakerSpace/Space/wiki/Documentation-%E2%80%90-Electronics-room)  
-[Documentation ‐ Membership fee](https://github.com/MKMakerSpace/Space/wiki/Documentation-%E2%80%90-Membership-fees)
+[Documentation ‐ Membership fee](https://github.com/MKMakerSpace/Space/wiki/Documentation-%E2%80%90-Membership-fees)  
+[Documentation ‐ Network Infrastructure](https://github.com/MKMakerSpace/Space/wiki/Documentation-%E2%80%90-Network-Infrastructure)  
