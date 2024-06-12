@@ -1,4 +1,11 @@
 <!-- A literal copy and paste of the content at [[https://mkmakerspace.co.uk/]] -->
+[Milton Keynes MakerSpace](https://mkmakerspace.co.uk/)
+
+[Home](https://mkmakerspace.co.uk/)  
+[About Us](https://mkmakerspace.co.uk/about-us/)  
+[Facilities](https://mkmakerspace.co.uk/facilities/)  
+[Membership](https://mkmakerspace.co.uk/membership/)  
+
 # Home page
 We are Milton Keynes Maker Space (a subgroup of [Men in Sheds MK](http://www.meninshedsmk.biz/portal/news.php)). We meet every Monday and Wednesday evening from 6pm until late at [Men in Sheds MK](http://www.meninshedsmk.biz/portal/viewpage.php?page_id=7) at Kiln Farm, Milton Keynes. We like to make things, chat about stuff and other bits and bobs. We are a friendly and inclusive bunch who are looking to meet new people and gain more members. [Come visit us!](https://mkmakerspace.co.uk/about-us/)
 
